@@ -2,7 +2,7 @@
 <?php
 
 // =====================================
-// BEAN YARD CAFÉ — DATABASE CONNECTION
+// BEAN YARD CAFE — DATABASE CONNECTION
 // =====================================
 
 $host = "localhost";

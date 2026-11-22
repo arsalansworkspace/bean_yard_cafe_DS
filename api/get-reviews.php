@@ -2,7 +2,7 @@
 <?php
 
 // =====================================
-// BEAN YARD CAFÉ — GET REVIEWS API
+// BEAN YARD CAFE — GET REVIEWS API
 // =====================================
 
 header("Content-Type: application/json; charset=UTF-8");

@@ -7,6 +7,6 @@ header("Content-Type: application/json");
 
 echo json_encode([
     "success" => true,
-    "message" => "BEAN YARD CAFÉ database connected successfully!"
+    "message" => "BEAN YARD CAFE database connected successfully!"
 ]);
 

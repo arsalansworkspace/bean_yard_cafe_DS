@@ -151,7 +151,7 @@ if (backToTopButton) {
 
 
 // =====================================
-// BEAN YARD CAFÉ — MYSQL REVIEWS SYSTEM
+// BEAN YARD CAFE — MYSQL REVIEWS SYSTEM
 // STATIC SLIDER — NO MARQUEE
 // =====================================
 
